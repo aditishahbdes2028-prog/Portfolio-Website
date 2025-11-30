@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditi Shah - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: #F5EFE7;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        
+        #nav-div {
+            background-color: #F5EFE7;
+            border-bottom: 3px solid #5C2E2E;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .logo-text {
+            color: #5C2E2E;
+            font-size: 24px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        
+        .star-icon {
+            color: #5C2E2E;
+            font-size: 28px;
+            margin-right: 8px;
+        }
+        
+        .nav-link {
+            color: #5C2E2E !important;
+            font-size: 18px;
+            margin-left: 30px;
+            text-decoration: none;
+        }
+        
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+        
+        
+        #hero-section {
+            min-height: 400px;
+            padding: 80px 0;
+        }
+        
+        .hero-text {
+            color: #5C2E2E;
+            font-size: 48px;
+            font-weight: bold;
+            line-height: 1.3;
+        }
+        
+        .hero-image {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 10px;
+        }
+        
+        .aditi-label {
+            background-color: #FF69B4;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 5px;
+            font-size: 20px;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        
+        .btn-work {
+            background-color: #5C2E2E;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            font-size: 18px;
+            margin-top: 20px;
+        }
+        
+        .btn-work:hover {
+            background-color: #7C3E3E;
+            color: white;
+        }
+        
+        
+        #about-section {
+            background-color: #D4E89E;
+            padding: 60px 0;
+            margin-top: 40px;
+            border-radius: 20px;
+        }
+        
+        .section-title {
+            color: #5C2E2E;
+            font-size: 42px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .about-text {
+            color: #5C2E2E;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.6;
+        }
+        
+        .star-decoration {
+            width: 60px;
+            height: 60px;
+            margin: 20px;
+        }
+        
+        
+        #education-section {
+            background-color: #D4E89E;
+            padding: 60px 0;
+            margin-top: 40px;
+            border-radius: 20px;
+        }
+        
+        .education-text {
+            color: #5C2E2E;
+            font-size: 18px;
+            text-align: center;
+            line-height: 1.8;
+        }
+        
+        
+        #interests-section {
+            padding: 60px 0;
+            margin-top: 40px;
+        }
+        
+        .interests-label {
+            background-color: #FF69B4;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-size: 28px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        
+        .interest-box {
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            font-size: 18px;
+            color: #5C2E2E;
+        }
+        
+        .interest-1 {
+            background-color: #FFB6A3;
+        }
+        
+        .interest-2 {
+            background-color: #D4E89E;
+        }
+        
+        .interest-3 {
+            background-color: #FFB6A3;
+        }
+        
+        .interest-4 {
+            background-color: #D4E89E;
+        }
+        
+       
+        #projects-section {
+            background-color: #FFB6A3;
+            padding: 60px 0;
+            margin-top: 40px;
+            border-radius: 20px;
+        }
+        
+        .project-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 0;
+            margin: 20px 0;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .project-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .project-title {
+            color: #5C2E2E;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        
+        #contact-section {
+            padding: 60px 0;
+            margin-top: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .contact-label {
+            background-color: #FF69B4;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-size: 28px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+        
+        .contact-box {
+            padding: 15px 30px;
+            margin: 15px 0;
+            border-radius: 5px;
+            font-size: 18px;
+            color: #5C2E2E;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .linkedin-box {
+            background-color: #E91E63;
+            color: white;
+        }
+        
+        .email-box {
+            background-color: #FFFFCC;
+            color: #5C2E2E;
+        }
+    </style>
+</head>
+<body>
+    
+
+    <div id="nav-div" class="container-fluid">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav class="navbar navbar-expand-lg">
+                        <div class="container-fluid p-3">
+                            <a class="navbar-brand logo-text" href="#home">
+                                <span class="star-icon">✦</span>Aditi Shah
+                            </a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarNav">
+                                <ul class="navbar-nav ms-auto">
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#home">Home</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#projects-section">Work</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#contact-section">Contact</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="home" class="container">
+        <div id="hero-section" class="row">
+            <div class="col-lg-7 col-md-12">
+                <h1 class="hero-text">I am a design student with a passion for branding, visual storytelling, and turning ideas into thoughtful visuals.</h1>
+                <button class="btn btn-work" onclick="document.getElementById('projects-section').scrollIntoView({behavior: 'smooth'})">See my work</button>
+            </div>
+            <div class="col-lg-5 col-md-12 text-center">
+                <div class="aditi-label">Aditi</div>
+                <img src="abtme.png" alt="Aditi Shah" class="hero-image">
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="container">
+        <div id="about-section" class="row">
+            <div class="col-lg-2 col-md-12 text-center">
+                    <path d="M50 10 L60 40 L90 50 L60 60 L50 90 L40 60 L10 50 L40 40 Z" fill="none" stroke="#E91E63" stroke-width="3"/>
+                </svg>
+            </div>
+            <div class="col-lg-8 col-md-12">
+                <h2 class="section-title">About me</h2>
+                <p class="about-text">I started ThePurplebellen at 15, creating customized stationery and illustrations, which shaped my creative journey. I enjoy collaborating, learning, and working on projects that blend aesthetics with meaning.</p>
+            </div>
+            <div class="col-lg-2 col-md-12 text-center">
+                    <path d="M50 10 L60 40 L90 50 L60 60 L50 90 L40 60 L10 50 L40 40 Z" fill="none" stroke="#E91E63" stroke-width="3"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="container">
+        <div id="education-section" class="row">
+            <div class="col-lg-2 col-md-12 text-center">
+                    <path d="M50 10 L60 40 L90 50 L60 60 L50 90 L40 60 L10 50 L40 40 Z" fill="none" stroke="#E91E63" stroke-width="3"/>
+                </svg>
+            </div>
+            <div class="col-lg-8 col-md-12">
+                <h2 class="section-title">Education</h2>
+                <div class="education-text">
+                    <p><strong>Bachelor of Design (2024 – 2028)</strong><br>Atlas SkillTech University, Mumbai</p>
+                    <p class="mt-4"><strong>Higher Secondary Education (12th Grade - 2024)</strong><br>Nand Vidhya Niketan, Jamnagar | 93.6%</p>
+                    <p class="mt-4"><strong>Secondary Education (10th Grade - 2022)</strong><br>St. Ann's High School, Jamnagar | 87.16%</p>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-12 text-center">
+                    <path d="M50 10 L60 40 L90 50 L60 60 L50 90 L40 60 L10 50 L40 40 Z" fill="none" stroke="#E91E63" stroke-width="3"/>
+                
+            </div>
+        </div>
+    </div>
+
+  
+    <div class="container">
+        <div id="interests-section" class="row">
+            <div class="col-lg-2 col-md-12 text-center">
+               
+            </div>
+            <div class="col-lg-8 col-md-12 text-center">
+                <div class="interests-label">Interests</div>
+                    <circle cx="25" cy="25" r="3" fill="#5C2E2E"/>
+                
+                <div class="row mt-4">
+                    <div class="col-lg-6 col-md-12">
+                        <div class="interest-box interest-1">
+                            <strong>1</strong> Branding & Packaging Design
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-12">
+                        <div class="interest-box interest-2">
+                            <strong>2</strong> Photography & Cinematography
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-12">
+                        <div class="interest-box interest-3">
+                            <strong>3</strong> Event Planning & Management
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-12">
+                        <div class="interest-box interest-4">
+                            <strong>4</strong> Exploring New Places & Experiences
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-12 text-center">
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="container">
+        <div id="projects-section" class="row">
+            <div class="col-12">
+                <h2 class="section-title">Selected Projects</h2>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="project-card" onclick="window.location.href='brand-identity.html'">
+                    <img src="image1.jpeg" alt="Brand Identity" class="project-image">
+                    <div class="project-title">Brand Identity</div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="project-card" onclick="window.location.href='card-deck.html'">
+                    <img src="card deck typography portfolio.jpg" alt="Card Deck Design" class="project-image">
+                    <div class="project-title">Card Deck Design</div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="project-card">
+                    <img src="img 3.jpeg" alt="Custom Stationery" class="project-image">
+                    <div class="project-title">Custom Stationery</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    
+    <div class="container">
+        <div id="contact-section" class="row">
+            <div class="col-lg-2 col-md-12 text-center">
+            
+            </div>
+            <div class="col-lg-8 col-md-12 text-center">
+                <div class="contact-label">Contact me</div>
+            
+                <div class="mt-4">
+                    <a href="http://www.linkedin.com/in/aditi-shah-411772371" target="_blank" class="contact-box linkedin-box text-decoration-none d-block mb-3">
+                        LinkedIn: Aditi Shah LinkedIn
+                    </a>
+                    <a  class="contact-box email-box text-decoration-none d-block">
+                        Your email: aditishah07.work@gmail.com 
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-12 text-center">
+                    
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+   
+</body>
+</html>

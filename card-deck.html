@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Deck Design - Aditi Shah</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: #F5EFE7;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+       
+        #nav-div {
+            background-color: #F5EFE7;
+            border-bottom: 3px solid #5C2E2E;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .logo-text {
+            color: #5C2E2E;
+            font-size: 24px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        
+        .star-icon {
+            color: #5C2E2E;
+            font-size: 28px;
+            margin-right: 8px;
+        }
+        
+        .nav-link {
+            color: #5C2E2E !important;
+            font-size: 18px;
+            margin-left: 30px;
+            text-decoration: none;
+        }
+        
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+        
+      
+        #project-section {
+            background-color: #D4E89E;
+            padding: 60px 40px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+            border-radius: 20px;
+        }
+        
+        .project-title {
+            color: #5C2E2E;
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .project-subtitle {
+            color: #5C2E2E;
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+        
+        .project-text {
+            color: #5C2E2E;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .project-images {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+        
+        .project-image {
+            width: 100%;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+        
+        
+    </style>
+</head>
+<body>
+    
+   
+    <div id="nav-div" class="container-fluid">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav class="navbar navbar-expand-lg">
+                        <div class="container-fluid p-3">
+                            <a class="navbar-brand logo-text" href="index.html">
+                                <span class="star-icon">✦</span>Aditi Shah
+                            </a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarNav">
+                                <ul class="navbar-nav ms-auto">
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="index.html">Home</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="index.html#projects-section">Work</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="index.html#contact-section">Contact</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="project-section" class="row">
+            <div class="col-lg-7 col-md-12">
+                <h1 class="project-title">Card Deck Design - Academic Project</h1>
+                <h2 class="project-subtitle">A study of type anatomy through play</h2>
+                
+                <p class="project-text">The Futura Card Deck transforms the study of typography into an interactive, visual experience. Each card highlights the anatomy of Futura's letterforms — known for their geometric precision and modernist clarity.</p>
+                
+                <p class="project-text"><strong>Design Language:</strong><br>
+                Structured, minimal, and modular. Soft pastel tones offset the strong geometry, creating a balanced visual rhythm.</p>
+                
+                <p class="project-text">The card backs use overlapping rectangles inspired by Futura's letterforms, while the manual and packaging build on its core shapes — the circle, triangle, and rectangle — to maintain consistency across the system.</p>
+            </div>
+            
+            <div class="col-lg-3 col-md-10">
+                <div class="project-images">
+                    <div class="image-row">
+                            <img src="card game 1.jpeg" alt="Card Y" class="project-image">
+                        </div>
+                    </div>                    
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
